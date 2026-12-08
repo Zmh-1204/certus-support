@@ -1,0 +1,37 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ---- IDE ----
+.idea/
+.vscode/
+
+# ---- 环境变量与密钥 ----
+.env
+.env.*
+!.env.example
+*.pem
+
+# ---- 运行时数据与日志 ----
+logs/
+*.log
+data/
+dataSources.local.xml
+
+# ---- 本地数据库 / 模型产物 ----
+*.db
+*.sqlite3
+models/
+*.onnx
+
+# ---- 系统 ----
+.DS_Store
+Thumbs.db
+desktop.ini
